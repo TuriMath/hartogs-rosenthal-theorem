@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+d674d287f783ccd2a583931cb2c6fe1012489da794e02d8aacce5a0fea9e5f11  Theorems/HartogsRosenthal/A.lean
+76d372e8c29c7a913559820e234e2683f214a0b6322f9e7c715360d576386165  Theorems/HartogsRosenthal/B.lean
+3d7614f57d20394a68c774291c2d871cf5979a1484a0aa1e11b104c848ecc5d9  Theorems/HartogsRosenthal/Equiv.lean
