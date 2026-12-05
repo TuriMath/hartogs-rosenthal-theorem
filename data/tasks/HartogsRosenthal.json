@@ -1,0 +1,14 @@
+{
+  "slug": "HartogsRosenthal",
+  "issue": "TuriMath/hartogs-rosenthal-theorem#1",
+  "tier": 3,
+  "source": "Hartogs & Rosenthal, Math. Ann. 104 (1931); Conway, A Course in Operator Theory, pp. 175-176; Gamelin, Uniform Algebras, pp. 46-47",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["Complex.integral_comp_polarCoord_symm", "Complex.lintegral_comp_polarCoord_symm", "ContinuousMap.starSubalgebra_topologicalClosure_eq_top_of_separatesPoints", "Set.exists_isOpen_lt_of_lt", "exists_pos_forall_lt_edist", "Convex.integral_mem", "integral_Ioi_of_hasDerivAt_of_tendsto'", "ContDiffBump", "MeasureTheory.norm_integral_le_lintegral_norm"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Self-contained: proves Cauchy-Pompeiu for compactly supported C^1 functions via polar coordinates (CP1.lean), then Stone-Weierstrass in (z, conj z) for a smooth approximant, a uniform small-area estimate for the Cauchy kernel (Kernel.lean) using measure zero of K, and a closed-subspace Bochner-integral argument (Approx.lean, IntMem.lean) for the part away from K. No TauCeti code was ported."
+}
